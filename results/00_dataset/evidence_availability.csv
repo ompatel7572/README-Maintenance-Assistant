@@ -1,0 +1,13 @@
+split,label,evidence_available,N
+test,0,False,88
+test,0,True,1873
+test,1,False,295
+test,1,True,1677
+train,0,False,652
+train,0,True,9633
+train,1,False,1734
+train,1,True,6971
+validation,0,False,159
+validation,0,True,2107
+validation,1,False,308
+validation,1,True,1553

@@ -1,0 +1,4 @@
+artifact,bytes
+models/r1/classical.joblib,1283791
+models/r1/joint_r16,2519623
+models/verification/s1/best_adapter,73929678

@@ -1,0 +1,3 @@
+-r requirements-cpu.txt
+-r requirements-colab.txt
+# Install CUDA-compatible PyTorch separately; preserve Colab's installed wheel.

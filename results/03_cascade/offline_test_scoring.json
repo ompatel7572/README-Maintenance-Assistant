@@ -1,0 +1,21 @@
+{
+  "r1_seconds": 59.76011835999816,
+  "paired_context_seconds": 144.9356624909633,
+  "diagnostic_score_cost": [
+    {
+      "method": "s1_raw",
+      "seconds": 837.0530166499993,
+      "tokens": 3578814,
+      "padded_tokens": 4754496,
+      "peak_gpu_gib": 3.8781919479370117
+    },
+    {
+      "method": "s1_structured",
+      "seconds": 823.1342454279984,
+      "tokens": 3517274,
+      "padded_tokens": 4687776,
+      "peak_gpu_gib": 3.8781919479370117
+    }
+  ],
+  "policy_sha": "1ff04cc8e38b5a61dc8161fe239fc4901000e2c9ae2034ef95d0d05995986e3f"
+}

@@ -1,0 +1,57 @@
+{
+  "mode": "cpu",
+  "notice": "Predicts historical README maintenance patterns, not verified documentation drift. Scores are not calibrated probabilities of actual maintenance need.",
+  "policy_note": "Additional CPU-only demo threshold calibrated from frozen development classical scores at 98.5% recall; not a new research result.",
+  "count": 3,
+  "verified": 0,
+  "budget_cap": 0,
+  "alerts": 2,
+  "runtime_seconds": 0.021804072999998425,
+  "results": [
+    {
+      "case_id": "apache/beam#12541",
+      "mode": "cpu",
+      "classical_score": 0.1580469955827947,
+      "semantic_score": null,
+      "hybrid_score": null,
+      "screening_score": 0.1580469955827947,
+      "screening_threshold": 0.0765455317512787,
+      "screening_alert": true,
+      "maintenance_alert": true,
+      "evidence_available": true,
+      "verified": false,
+      "routing_reason": "screening_alert_retained",
+      "provenance": "Archived illustrative excerpt; partial metadata and truncated patches; not parity fixture"
+    },
+    {
+      "case_id": "returntocorp/semgrep#41",
+      "mode": "cpu",
+      "classical_score": 0.5975882388498979,
+      "semantic_score": null,
+      "hybrid_score": null,
+      "screening_score": 0.5975882388498979,
+      "screening_threshold": 0.0765455317512787,
+      "screening_alert": true,
+      "maintenance_alert": true,
+      "evidence_available": true,
+      "verified": false,
+      "routing_reason": "screening_alert_retained",
+      "provenance": "Archived illustrative excerpt; partial metadata and truncated patches; not parity fixture"
+    },
+    {
+      "case_id": "mattermost/mattermost-server#18639",
+      "mode": "cpu",
+      "classical_score": 0.029598983143515504,
+      "semantic_score": null,
+      "hybrid_score": null,
+      "screening_score": 0.029598983143515504,
+      "screening_threshold": 0.0765455317512787,
+      "screening_alert": false,
+      "maintenance_alert": false,
+      "evidence_available": true,
+      "verified": false,
+      "routing_reason": "below_screening_threshold",
+      "provenance": "Archived illustrative excerpt; partial metadata and truncated patches; not parity fixture"
+    }
+  ]
+}

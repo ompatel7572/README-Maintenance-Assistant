@@ -1,0 +1,6 @@
+base,method,metric,delta,low,high,replicates
+raw_matched,structured_matched,absolute_fp_reduction,6.0,2.0,11.0,2000
+raw_matched,structured_matched,relative_fp_reduction,0.008486562942008486,0.0026629390118177976,0.016439691113347428,2000
+raw_matched,structured_matched,recall_delta,0.000592066311426942,-0.0013519554630283537,0.0029261691341932986,2000
+raw_matched,structured_matched,precision_delta,0.0019101019139784459,0.0005507231389987155,0.003703666529415577,2000
+raw_matched,structured_matched,calls_saved,0.0,0.0,0.0,2000

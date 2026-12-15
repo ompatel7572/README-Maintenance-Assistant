@@ -1,0 +1,9 @@
+label,eligible,has_base_readme,has_nonreadme_patch,readme_in_file_list,N
+0,0,False,True,False,8
+0,0,True,False,False,106
+0,0,True,False,True,87
+0,0,True,True,True,475
+0,1,True,True,False,14512
+1,0,False,True,True,7
+1,0,True,False,True,2645
+1,1,True,True,True,12538

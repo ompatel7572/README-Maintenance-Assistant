@@ -1,0 +1,31 @@
+{
+  "raw_counts": {
+    "1": 15203,
+    "0": 15188
+  },
+  "unique": 30378,
+  "duplicates": 13,
+  "eligible": 27050,
+  "repos": 805,
+  "split_counts": {
+    "train": 18990,
+    "validation": 4127,
+    "test": 3933
+  },
+  "reference_counts": {
+    "train": 18990,
+    "validation": 4127,
+    "test": 3933
+  },
+  "seconds": 64.72556552800006,
+  "sha256": {
+    "/content/drive/MyDrive/DocSync_R1/prepared-data-augmented.jsonl": "d20bee4de679428aa7ee9efcb60014e67d5747f43656df6cd6927911c847e7fa",
+    "/content/drive/MyDrive/DocSync_R1/negative-prepared-data-augmented.jsonl": "c938f571e0573cde33bbfef4ba0aaef6c7ec732b1d662876ac6ba02e9a9514fb"
+  },
+  "limitations": [
+    "Historical label is an edit proxy",
+    "Eligibility differs by label",
+    "Commit order is supplied, not proven chronological; base snapshot timing not independently established",
+    "Other documentation patches and cues may remain in R1"
+  ]
+}

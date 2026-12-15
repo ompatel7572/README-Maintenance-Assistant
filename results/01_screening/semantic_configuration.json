@@ -1,0 +1,25 @@
+{
+  "model": "microsoft/unixcoder-base",
+  "revision": "5604afdc964f6c53782a6813140ade5216b99006",
+  "seed": 42,
+  "max_epochs": 3,
+  "batch": 4,
+  "eval_batch": 12,
+  "grad_accum": 4,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "early_stop_patience": 2,
+  "inner_seed": 207,
+  "inner_fraction": 0.12,
+  "token_caps": [
+    55,
+    95,
+    102
+  ],
+  "rank_list": [
+    0,
+    8,
+    16,
+    32
+  ]
+}

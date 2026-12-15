@@ -1,0 +1,213 @@
+{
+  "policies": {
+    "r1": {
+      "kind": "r1",
+      "budget": 0.0,
+      "route": "lowest",
+      "score": null,
+      "seed": 42,
+      "t1": 0.1567519383468159,
+      "t3": 2.0,
+      "margin": 0.985,
+      "cv_feasible": true
+    },
+    "cheap": {
+      "kind": "cheap",
+      "budget": 0.0,
+      "route": "lowest",
+      "score": null,
+      "seed": 42,
+      "t1": 0.1567519383468159,
+      "t3": 2.0,
+      "t_available": 0.1567519383468159,
+      "t_missing": 0.2481209143329571,
+      "margin": 0.985,
+      "cv_feasible": true
+    },
+    "raw": {
+      "kind": "cascade",
+      "budget": 0.1,
+      "route": "lowest",
+      "score": "s1_raw",
+      "seed": 42,
+      "t1": 0.121876210609403,
+      "t3": 0.2351084,
+      "margin": 0.985,
+      "cv_feasible": true
+    },
+    "proposed": {
+      "kind": "cascade",
+      "budget": 0.1,
+      "route": "lowest",
+      "score": "s1_structured",
+      "seed": 42,
+      "t1": 0.121876210609403,
+      "t3": 0.29746994,
+      "margin": 0.985,
+      "cv_feasible": true
+    },
+    "unrestricted": {
+      "kind": "cascade",
+      "budget": 1.0,
+      "route": "lowest",
+      "score": "s1_structured",
+      "seed": 42,
+      "t1": 0.121876210609403,
+      "t3": 0.049681157,
+      "margin": 0.985,
+      "cv_feasible": true
+    },
+    "uncertainty": {
+      "kind": "cascade",
+      "budget": 0.1,
+      "route": "uncertainty",
+      "score": "s1_structured",
+      "seed": 42,
+      "t1": 0.1567519383468159,
+      "t3": 0.01311495,
+      "margin": 0.985,
+      "cv_feasible": true
+    },
+    "random_42": {
+      "kind": "cascade",
+      "budget": 0.1,
+      "route": "random",
+      "score": "s1_structured",
+      "seed": 42,
+      "t1": 0.1567519383468159,
+      "t3": 0.036356665,
+      "margin": 0.985,
+      "cv_feasible": true
+    },
+    "random_43": {
+      "kind": "cascade",
+      "budget": 0.1,
+      "route": "random",
+      "score": "s1_structured",
+      "seed": 43,
+      "t1": 0.1567519383468159,
+      "t3": 0.01311495,
+      "margin": 0.985,
+      "cv_feasible": true
+    },
+    "random_44": {
+      "kind": "cascade",
+      "budget": 0.1,
+      "route": "random",
+      "score": "s1_structured",
+      "seed": 44,
+      "t1": 0.1567519383468159,
+      "t3": 0.037047174,
+      "margin": 0.985,
+      "cv_feasible": true
+    },
+    "random_45": {
+      "kind": "cascade",
+      "budget": 0.1,
+      "route": "random",
+      "score": "s1_structured",
+      "seed": 45,
+      "t1": 0.1567519383468159,
+      "t3": 0.049681157,
+      "margin": 0.985,
+      "cv_feasible": true
+    },
+    "random_46": {
+      "kind": "cascade",
+      "budget": 0.1,
+      "route": "random",
+      "score": "s1_structured",
+      "seed": 46,
+      "t1": 0.1567519383468159,
+      "t3": 0.01311495,
+      "margin": 0.985,
+      "cv_feasible": true
+    }
+  },
+  "source_and_model_hashes": {
+    "manifests/dataset_manifest.csv": "c97d2ec19bbe210c64b3f6f40486a87cc58b744b98fd2d491e4d8e0feb47a911",
+    "results/01_screening/frozen_screening_config.json": "3732cc531049406d83b800013d242bd985073be23113688416c55e6d6407c484",
+    "results/02_verification/slm_sample_manifest.csv": "2d98fe808abf81a765fcbe847bf53d76b56041ed895f103e4edb0231156e3f63",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/analysis.py": "4d06010ea0c41d305476de2f05a8ef824d2d6dd95a4c6531bbe7b7b4f9a5e8eb",
+    "src/common.py": "749c46219216cc2ce78bda34ead9936c6437663f6807bb61cd325c66ba44cd95",
+    "src/data.py": "bb0948d2aa00109d87ff6b0934c4f2ed624f7922d85560cc6c52e0a0a04dcbe7",
+    "src/features.py": "8ef9e4916d1543ab54b6c62f7b6308d721fcb45a25e10fdd1ff1a4d13366e43d",
+    "src/policy.py": "5d106698723104d2f114fd39c9fa4e097fd6266a71b4875a429c814aaced7d13",
+    "src/retrieval.py": "75cdf2c7c7bd2f5a7c6816299cad04a03ea9641c139960ffddd309d84f381879",
+    "src/rules.py": "939bf3d02b73b021a9dad24b1186060b496ced955ca91b2fc6a23ff32d9ace78",
+    "src/screening.py": "caf7aebf9a8f81efe86006f0d09be113a423080fb9424e7d417c153f752d4d19",
+    "src/validity.py": "d60d114855163ef9afc7ef8ff70e93d82160c5eb67a297c66c76e1246d90a10f",
+    "src/verifier.py": "d88c5b2280d83d298671b1022dbf2e83d0b49ec54443aefc6e4e1e46f9f93b54",
+    "models/r1/classical.joblib": "81c5627f4a3e7effbac7c0d3d2d248a89a25c07725eb2c42d56fbddd6f974ad8",
+    "models/r1/joint_r16/best_head.pt": "eaf39cb35ed431a2674878007acb9c998c8625385ca299a60deba2b51bfac6d8",
+    "models/r1/joint_r16/best_adapter/README.md": "9d4791f3539c96ea8d3bf9171b928881f5b03e247701cf56d7326d3d5788b68b",
+    "models/r1/joint_r16/best_adapter/adapter_config.json": "d2a4d2023195043fb2dbf2fc79afed3f58c2a184ddb5dc9ef2221ed4af63bedb",
+    "models/r1/joint_r16/best_adapter/adapter_model.safetensors": "e201367251f3461565d68a4718b284b2550009d9ec966a4c11762d4e46ae2bf7",
+    "models/verification/s1/best_adapter/README.md": "1ef9d89c6c02910fc793cfcc7450ed7cd240546f0d2b0db4863d2fc09893b5ab",
+    "models/verification/s1/best_adapter/adapter_model.safetensors": "920bf26f7a84dde1181f3ecc33ae381ae07fe010ee274775d62f0fe194f312d2",
+    "models/verification/s1/best_adapter/adapter_config.json": "57e67e11738cc0b60c68b2fa84e9730efdc6af17a65d42415bfa2aee3abf3d07",
+    "results/01_screening/development_predictions.csv": "71a2e412031f2451013a8c9015debe27d4576504fe7e496e73794eba02dc162b",
+    "results/02_verification/paired_verifier_scores.csv": "388f21fcd4bc103853d23d49e7684060dd12a3b92d34f91283a2c6cfb7c78ede",
+    "PROTOCOL.md": "b72c50ebd62a8b00c18bca26bf393d6427996592be042ff6112031104b67d0c8",
+    "IMPLEMENTATION_DECISIONS.md": "09370fbf3837898700eb0d65c4f52a6a1a1bc0db4bb4b7df498f63c8ec4e6624",
+    "requirements-colab.txt": "7be5a63307a45c03132af683fe697997a6f2d4758aa03489ef66c33c9af911e8"
+  },
+  "goal": 0.98,
+  "recall_margin": 0.005,
+  "protocol": "clean reproduction; retrospective previously inspected test; no test selection",
+  "config": {
+    "budgets": [
+      0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.5,
+      1.0
+    ],
+    "gates": [
+      0.95,
+      0.97,
+      0.98,
+      0.985,
+      0.99,
+      0.995,
+      1.0
+    ],
+    "margins": [
+      0.98,
+      0.985,
+      0.99,
+      0.995
+    ],
+    "random_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "environment": {
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.16.3",
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "accelerate": "1.15.0",
+      "bitsandbytes": "0.50.2",
+      "sentence-transformers": "5.1.2",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "0.36.2"
+    },
+    "cuda": "13.0",
+    "gpu": "NVIDIA L4"
+  }
+}

@@ -1,0 +1,3 @@
+split,N,rule_cases,old_match_cases,usable_queries,rules,supported_files,complete_hunks,rule_coverage
+train,18990,4053,329,4053,68993,76470,110778,0.21342812006319115
+validation,4127,802,58,802,11651,13581,22385,0.19433002180760844

@@ -1,0 +1,13 @@
+# Preserve frozen research bytes on Windows and Unix.
+src/** -text
+results/** -text
+manifests/** -text
+models/** -text
+requirements-colab.txt -text
+*.ipynb text eol=lf
+*.py text eol=lf
+# More specific rules follow general rules.
+src/** -text
+*.joblib binary
+*.safetensors binary
+*.pt binary

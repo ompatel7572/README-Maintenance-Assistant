@@ -1,0 +1,19 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "torch": "2.14.1+cpu",
+    "transformers": "4.57.1",
+    "peft": "0.22.0",
+    "accelerate": "1.16.0",
+    "sentence-transformers": "5.7.0",
+    "tokenizers": "0.22.2",
+    "huggingface-hub": "0.36.2"
+  },
+  "cuda": null,
+  "gpu": null
+}

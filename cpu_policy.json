@@ -1,0 +1,5 @@
+{
+  "threshold": 0.0765455317512787,
+  "development_recall": 0.9854916711445459,
+  "method": "Additional CPU-only demo threshold calibrated from frozen development classical scores at 98.5% recall; not a new research result."
+}

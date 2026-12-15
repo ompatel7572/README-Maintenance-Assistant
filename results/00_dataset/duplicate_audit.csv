@@ -1,0 +1,14 @@
+case_id,label,evidence_conflict
+wagtail/wagtail#5979,1,False
+wagtail/wagtail#5840,1,False
+wagtail/wagtail#4817,1,False
+wagtail/wagtail#5647,1,False
+wagtail/wagtail#4679,1,False
+wagtail/wagtail#5210,1,False
+wagtail/wagtail#5969,1,False
+wagtail/wagtail#5689,1,False
+vitessio/vitess#7542,1,False
+wagtail/wagtail#5622,1,False
+prettier/prettier#10115,1,False
+wagtail/wagtail#4818,1,False
+wagtail/wagtail#4718,1,False

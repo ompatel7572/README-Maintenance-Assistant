@@ -1,0 +1,22 @@
+[
+  {
+    "review": "rules",
+    "expected": 70,
+    "paired_completed": 0,
+    "status": "pending",
+    "agreement": null,
+    "kappa": null,
+    "adjudicated_count": 0,
+    "adjudicated_distribution": {}
+  },
+  {
+    "review": "maintenance",
+    "expected": 32,
+    "paired_completed": 0,
+    "status": "pending",
+    "agreement": null,
+    "kappa": null,
+    "adjudicated_count": 0,
+    "adjudicated_distribution": {}
+  }
+]

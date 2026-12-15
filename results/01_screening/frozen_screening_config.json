@@ -1,0 +1,8 @@
+{
+  "weight_classical": 0.75,
+  "weight_semantic": 0.25,
+  "rank": 16,
+  "marker_corrected": true,
+  "model_revision": "5604afdc964f6c53782a6813140ade5216b99006",
+  "manifest_sha": "c97d2ec19bbe210c64b3f6f40486a87cc58b744b98fd2d491e4d8e0feb47a911"
+}

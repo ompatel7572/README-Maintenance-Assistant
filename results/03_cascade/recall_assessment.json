@@ -1,0 +1,8 @@
+{
+  "absolute_goal": 0.98,
+  "observed": 0.9710953346855984,
+  "relative_margin": 0.005,
+  "lower_ci": -0.008620689655172379,
+  "preservation_supported": false,
+  "conditional_inference": "Previously inspected test; intervals conditional on fitted models/policies"
+}
