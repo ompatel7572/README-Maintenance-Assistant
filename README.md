@@ -17,7 +17,7 @@ Software changes may make project documentation outdated. Instead of invoking a 
 
 Inputs include GitHub PR URLs, JSON/JSONL uploads, and bundled example excerpts. The interface presents model scores, routing decisions, available documentation evidence, CSV/JSON exports and archived research results.
 
-<p align="center"><img src="docs/screenshots/maintenance_alert_pipeline_horizontal.png" alt="Research architecture" width="490"></p>
+<p align="center"><img src="docs/screenshots/maintenance_alert_pipeline_horizontal.png" alt="Research architecture"></p>
 
 ## Application demonstration
 
