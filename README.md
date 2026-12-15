@@ -25,7 +25,7 @@ The screenshots below were captured during the working CPU/Colab GPU demonstrati
 
 ### Configure and analyze
 
-![Application overview](docs/screenshots/application_overview.png)
+![Application overview](docs/screenshots/maintenance_alert_pipeline_horizontal.png)
 
 ### Inspect individual decisions
 
